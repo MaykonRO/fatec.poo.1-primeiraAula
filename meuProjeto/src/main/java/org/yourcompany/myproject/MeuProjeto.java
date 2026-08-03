@@ -11,6 +11,10 @@ package org.yourcompany.myproject;
 public class MeuProjeto {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        println("teste bala");
+    }
+
+    public static String println (String msg){
+        return msg;
     }
 }
