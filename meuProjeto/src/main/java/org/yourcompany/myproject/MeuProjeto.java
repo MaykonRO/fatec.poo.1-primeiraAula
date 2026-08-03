@@ -8,5 +8,13 @@ public class MeuProjeto {
 
         c.latir();
         c.mostrarRaca();
+
+        Cachorro d = new Cachorro();
+
+        d.nome = "princesa";
+        d.raca = "pitbull";
+
+        d.latir();
+        d.mostrarRaca();
     }
 }
