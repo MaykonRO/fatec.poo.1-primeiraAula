@@ -12,7 +12,7 @@ public class MeuProjeto {
 
         Cachorro c = new Cachorro();
         c.nome = "baidu";
-        c.raca = "Husky";
+        c.raca = "Husky ";
 
         c.latir();
         c.mostrarRaca();
