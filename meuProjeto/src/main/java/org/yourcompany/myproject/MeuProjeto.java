@@ -2,6 +2,14 @@ package org.yourcompany.myproject;
 
 public class MeuProjeto {
     public static void main(String[] args) {
+        Contador cont = new Contador();
+
+        cont.decrementar();
+        cont.incrementar();
+        cont.incrementar();
+        cont.mostrar();
+        
+
         Cachorro c = new Cachorro();
         c.nome = "baidu";
         c.raca = "Husky";

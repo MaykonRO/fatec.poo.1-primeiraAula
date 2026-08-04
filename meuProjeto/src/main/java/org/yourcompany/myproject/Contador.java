@@ -9,7 +9,7 @@ public class Contador {
     }
 
     void decrementar(){
-        if (quantidade > 0) quantidade--;
+        if (quantidade > 0) quantidade--; else System.out.println("Não pode ser menor que 0");
     }
 
     void zerar(){
